@@ -1,0 +1,87 @@
+body {
+    font-family: "Orbitron", sans-serif;
+    text-align: center;
+    background: linear-gradient(#a2d2ff,#EFB0C9);
+    color: #ffffff;
+    text-overflow: 1px 0px black;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+h1, h2, h4, p {
+    text-shadow: 0px 0px 1px black;
+}
+
+
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 6px solid #EFB0C9;
+}
+
+#bd-age {
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0 10px 0;
+}
+#bd-date {
+    margin: 0;
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#header {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+}
+.gift-section {
+    margin-top: 50px;
+}
+.gift-title {
+    margin-bottom: 15px;
+}
+.gift-hint {
+    padding-bottom: 15px;
+    margin: 0;
+}
+#gift-img-cheers {
+    height: 200px;
+}
+.gift-img {
+    margin: 0 auto;
+    width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("camera/gift.jpg");
+    background-size: cover;
+}
+.gift-img:hover {
+    background-image: url("camera/happy.webp");
+
+}
+#gift-img-hot:hover {
+    background-image: url("camera/hot.webp");
+}
+#gift-img-beautiful:hover {
+    background-image: url("camera/beautiful.webp");
+}
+#gift-img-badass:hover {
+    background-image: url("camera/badass.webp");
+}
+#gift-img-cheers:hover {
+    background-image: url("camera/cheers.webp");
+}
+footer{
+    background-color: white;
+    color: chocolate;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
